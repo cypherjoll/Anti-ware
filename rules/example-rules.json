@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "pack": {
+    "id": "org.antiware.example",
+    "version": "1.0.0",
+    "created_at": "2026-08-07T00:00:00Z",
+    "description": "Synthetic examples only. These indicators do not describe a real campaign.",
+    "license": "CC0-1.0",
+    "sources": [
+      "https://research.example.test/antiware/synthetic-advisory"
+    ]
+  },
+  "indicators": [
+    {
+      "id": "example-domain-001",
+      "type": "domain",
+      "value": "spyware-demo.test",
+      "match": "subdomain",
+      "severity": "high",
+      "confidence": 90,
+      "family": "synthetic-demo",
+      "tags": ["synthetic", "documentation"],
+      "source": "https://research.example.test/antiware/synthetic-advisory"
+    },
+    {
+      "id": "example-url-001",
+      "type": "url",
+      "value": "https://delivery-demo.test/payload",
+      "match": "exact",
+      "severity": "medium",
+      "confidence": 80,
+      "family": "synthetic-demo",
+      "tags": ["synthetic", "documentation"],
+      "source": "https://research.example.test/antiware/synthetic-advisory"
+    }
+  ]
+}
